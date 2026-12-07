@@ -131,14 +131,14 @@ export function LoginForm({ redirect }: { redirect?: string }) {
             Sign Up
           </Link>
         </FieldDescription>
-        {/* <FieldDescription className="px-6 text-center">
+        <FieldDescription className="px-6 text-center">
           <Link
             href="/forgot-password"
             className="text-[#b480f7] lg:text-[#904be2]/90 underline hover:text-indigo-300 font-medium"
           >
             Forgot password?
           </Link>
-        </FieldDescription> */}
+        </FieldDescription>
       </div>
 
     </div>

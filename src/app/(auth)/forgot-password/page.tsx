@@ -5,7 +5,7 @@ const ForgotPasswordPage = () => {
 
   return (
 
-    <div>
+    <div className="flex w-5/6 mx-auto p-10 mt-10">
       <ForgotPasswordForm />
     </div>
   );
