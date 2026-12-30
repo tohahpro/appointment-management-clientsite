@@ -143,7 +143,7 @@ export async function proxy(request: NextRequest) {
   }
 
   // Rule 5: User is trying to access protected route
-  if (routeOwner === "ADMIN" || routeOwner === "SUPER_ADMIN" || routeOwner === "MODERATOR") {
+  if (routeOwner === "ADMIN" || routeOwner === "DOCTOR" || routeOwner === "PATIENT") {
     if (userRole !== routeOwner) {
       return NextResponse.redirect(
         new URL(getDefaultDashboardRoute(userRole as UserRole), request.url)

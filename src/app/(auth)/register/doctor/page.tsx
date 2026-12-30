@@ -4,7 +4,7 @@ import { getSpeacialities } from "@/services/admin/specialitiesManagement";
 import Link from "next/link";
 
 
-
+export const dynamic = "force-dynamic";
 const DoctorPage = async () => {
 
     const specialties = await getSpeacialities()

@@ -3,7 +3,7 @@ import BrandLogo from "@/components/shared/BrandLogo";
 import Link from "next/link";
 
 
-
+export const dynamic = "force-dynamic";
 const PatientPage = () => {
 
     return (

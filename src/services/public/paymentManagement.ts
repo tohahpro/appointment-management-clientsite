@@ -2,10 +2,9 @@
 
 import { revalidatePath } from "next/cache";
 import { serverFetch } from "@/lib/server-fetch";
-import { TCreatePaymentPayload } from "../../../types/payment.interface";
 
 
-export async function createPayment(payload: TCreatePaymentPayload) {
+export async function createPayment(payload: any) {
     try {
         const response = await serverFetch.post("/payment", {
             headers: {

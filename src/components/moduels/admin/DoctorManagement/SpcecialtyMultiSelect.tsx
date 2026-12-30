@@ -9,8 +9,8 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { ISpecialty } from "@/types/specialities.interface";
 import { X } from "lucide-react";
+import { ISpecialty } from "../../../../../types/specialities.interface";
 
 interface SpecialtyMultiSelectProps {
   selectedSpecialtyIds: string[];

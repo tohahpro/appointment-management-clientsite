@@ -32,7 +32,8 @@ const DashboardMobileSidebar = ({
 
     const userName =
         userInfo.admin?.name ||
-        userInfo.tailor?.name ||
+        userInfo.doctor?.name ||
+        userInfo.patient?.name ||
         "User";
 
     const userInitial =

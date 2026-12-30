@@ -59,7 +59,7 @@ const MobileMenu = ({
                                                 </div>
 
                                                 <div>
-                                                    <p className="text-sm font-medium">{userInfo.admin?.name || userInfo.tailor?.name}</p>
+                                                    <p className="text-sm font-medium">{userInfo.admin?.name || userInfo.doctor?.name || userInfo.patient?.name}</p>
                                                     <p className="text-xs text-muted-foreground">{userInfo.email}</p>
                                                     <p className="text-xs text-primary capitalize">
                                                         {userInfo.role.toLowerCase()}
