@@ -2,6 +2,7 @@ import DoctorReviews from "@/components/moduels/DoctorDetails/DoctorReviews";
 import DoctorProfileContent from "@/components/moduels/DoctorDetails/portfolioContent";
 import { getDoctorById } from "@/services/admin/doctorManagement";
 
+export const dynamic = "force-dynamic";
 const DoctorDetailPage = async ({
     params,
 }: {
